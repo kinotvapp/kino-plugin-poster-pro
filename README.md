@@ -39,9 +39,9 @@ Poster Pro no los pide ahí, y con la clave gratuita los toma de OpenPosterDB o 
 
 ## Instalarlo
 
-Aparece en **Plugins ▸ Recomendados**. También a mano:
+Búscalo por su nombre en **Plugins ▸ Agregar plugins**. También a mano:
 
-1. Abre Kino ▸ **Plugins** ▸ **+**.
+1. Abre Kino ▸ **Plugins ▸ Agregar plugins ▸ +** (en la TV, **Ajustes ▸ Plugins ▸ +**).
 2. Escribe `kinotvapp/kino-plugin-poster-pro` y toca **Agregar** ▸ **Instalar**.
 
 La hoja de instalación avisa de los dos servidores con los que habla (`openposterdb.com` y `api.ratingposterdb.com`).
